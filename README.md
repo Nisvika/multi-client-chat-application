@@ -135,6 +135,25 @@ Enter a different username for each client.
 - Graphical user interface
 - Secure communication using encryption
 
+
+## 📸 Application Screenshots
+
+### 1. Server Running
+![Server Running](screenshots/server-running.png)
+
+### 2. Client joining
+![Client joining](screenshots/user1-joined.png) ![Client joining](screenshots/user2-joined.png)
+
+### 3. Client Communication
+![Client Communication](screenshots/client-communication.png)
+
+### 4. Online Users
+![Online Users](screenshots/online-users.png)
+
+### 5. User leaving notification
+![User leaving notification](screenshots/user-leaving-notification.png)
+
+
 ## 🎯 Learning Outcomes
 
 - Understanding Java Socket Programming.
